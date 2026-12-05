@@ -166,7 +166,23 @@ Source is represented by 1 utterance, reference uses 10 utterances
 
 
 ## Citation
-BibTeX entry or link to citation.
+
+If you use this code, please cite:
+
+A. Selitskiy and M. Kocharekar, "Discrete Optimal Transport and Voice Conversion,"
+in *2026 11th International Conference on Machine Learning Technologies (ICMLT)*, 2026, pp. 318–322.
+doi: [10.1109/ICMLT69916.2026.11688511](https://doi.org/10.1109/ICMLT69916.2026.11688511)
+
+```bibtex
+@InProceedings{DVCOT,
+  author    = {Selitskiy, A. and Kocharekar, M.},
+  title     = {Discrete Optimal Transport and Voice Conversion},
+  booktitle = {2026 11th International Conference on Machine Learning Technologies (ICMLT)},
+  year      = {2026},
+  pages     = {318--322},
+  doi       = {10.1109/ICMLT69916.2026.11688511}
+}
+```
 
 ---
 Created with ❤️ using GitHub Pages.
